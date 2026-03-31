@@ -1,0 +1,21 @@
+# Local secrets
+.env
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+aienv/
+.venv/
+venv/
+env/
+
+# Gradio runtime state
+.gradio/
+
+# Generated media
+response.mp3
